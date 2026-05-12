@@ -6,6 +6,9 @@ pipeline {
 
         stage('Build') {
             steps {
+
+                echo 'Webhook Trigger Successful'
+
                 echo 'Building Application'
             }
         }
